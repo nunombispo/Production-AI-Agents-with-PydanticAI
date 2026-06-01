@@ -1,0 +1,10 @@
+[project]
+name = "chapter-03"
+version = "0.1.0"
+description = "Chapter 2 classifier plus chapter 3 deploy (poll + comment)"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.28,<1",
+    "pydantic-ai-slim[anthropic]==1.97.0",
+    "python-dotenv>=1.0,<2",
+]

@@ -1,0 +1,10 @@
+[project]
+name = "chapter-02"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.28,<1",
+    "pydantic-ai-slim[anthropic]==1.97.0",
+    "python-dotenv>=1.0,<2",
+]
