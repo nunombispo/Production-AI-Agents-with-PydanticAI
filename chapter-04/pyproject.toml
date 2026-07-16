@@ -1,0 +1,20 @@
+[project]
+name = "chapter-04"
+version = "0.1.0"
+description = "Chapter 3 project plus tools, dependency injection, and the first test suite"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.28,<1",
+    "pydantic-ai-slim[anthropic]==1.97.0",
+    "python-dotenv>=1.0,<2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0,<9",
+    "pytest-asyncio>=0.24,<1",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["."]
